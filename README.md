@@ -1,2 +1,2 @@
-# face-monitoring-system
-This is a Face Monitoring System will use in Exam to prevent the cheating in exam. 
+# face-mask-detection-system
+This System is used to detect whether the person wear a mask or not.
